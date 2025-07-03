@@ -1,0 +1,15 @@
+com\grpc\user\service\handler\UserInformationRequestHandler.class
+com\grpc\user\service\advice\ServiceExceptionHandler.class
+com\grpc\user\service\handler\StockTradeRequestHandler.class
+com\grpc\user\model\PortfolioItem.class
+com\grpc\user\config\ServerConfiguration.class
+com\grpc\user\exceptions\UnknownUserException.class
+com\grpc\user\UserServiceApplication.class
+com\grpc\user\utils\EntityMessageMapper.class
+com\grpc\user\repository\CustomerRepo.class
+com\grpc\user\service\UserService.class
+com\grpc\user\exceptions\InsufficientSharesException.class
+com\grpc\user\repository\PortfolioItemRepo.class
+com\grpc\user\model\Customer.class
+com\grpc\user\exceptions\UnknownTickerException.class
+com\grpc\user\exceptions\InsufficientBalanceException.class

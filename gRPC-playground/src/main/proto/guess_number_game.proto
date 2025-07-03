@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package guess_number_game;
+
+option java_multiple_files = true;
+option java_package = "com.proto.models.guess_game";
+
+enum Result {
+  UNKNOWN = 0;
+  CORRECT = 1;
+  TOO_LOW = 2;
+  TOO_HIGH = 3;
+}
+
+message GuessRequest {
+  int32 guess = 1;
+}
+
+message GuessResponse {
+  int32 attempt = 1;
+  Result result = 2;
+}
+
+service GuessNumber {
+  rpc MakeGuess(stream GuessRequest) returns (stream GuessResponse);
+}

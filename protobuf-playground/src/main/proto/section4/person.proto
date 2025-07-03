@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package section4;
+
+import "section4/common/address.proto";
+import "section4/common/car.proto";
+
+option java_multiple_files = true;
+option java_package = "com.proto.models.section4";
+
+message Person {
+
+  string name = 1;
+  optional int32 age = 2;
+  section4.common.Address address = 3;
+  section4.common.Car car = 4;
+
+}
